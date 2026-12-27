@@ -74,6 +74,10 @@ leur mise en pratique.
 | Préparer et transformer les données avec un outil ETL | Power Query | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
 | Modéliser les données selon un schéma en étoile | Power BI, relations entre tables | [P10 – Schéma relationnel](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Schema_relationnel.png) |
 | Construire des mesures et des calculs dynamiques | DAX, Power BI | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
+| Concevoir et structurer un pipeline ELT | SQL, dbt Cloud, Snowflake, staging / intermediate / marts | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
+| Automatiser les contrôles de qualité des données | dbt, tests unique, not_null, accepted_values | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) · [P8 – Présentation, page 8](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_3_presentation_112026.pdf#page=8) |
+| Documenter le lignage et assurer la traçabilité des transformations | DAG dbt, Git, GitHub | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
+| Appliquer les principes de minimisation, pseudonymisation et agrégation des données | SQL, dbt, gouvernance des données | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
 
 ### Visualisation des données et aide à la décision
 
@@ -150,6 +154,18 @@ les résultats, les recommandations ainsi que les livrables
 et les compétences associées.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md">
+<img src="https://raw.githubusercontent.com/imane-hmd/p8-dbt-students/main/Visuels/vignette.png" width="100%" alt="Graphe de lignage des transformations sociodémographiques dans dbt">
+</a>
+<h3>P8 – Analyse de l'évolution des profils sociodémographiques</h3>
+<p>Construction d'un pipeline ELT et comparaison des profils des apprenants Data à un référentiel démographique de l'INSEE.</p>
+<p><strong>Outils :</strong> SQL, Snowflake, dbt, Python, GitHub</p>
+<a href="https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
   <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P10-Etude-Eau-Potable">
