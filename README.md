@@ -66,6 +66,10 @@ leur mise en pratique.
 |---|---|---|
 | Nettoyer et fiabiliser les données | Python, Pandas | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) · [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
 | Collecter et consolider des données multisources | Python, Pandas, FAO, Banque mondiale | [P11 – Notebook de préparation](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_1_preparation_nettoyage_analyse_exploratoire_092026.ipynb) |
+| Réaliser une analyse exploratoire des données (EDA) | Python, Pandas, Jupyter, statistiques descriptives | [P6 – Notebook d'analyse](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) |
+| Effectuer des jointures et contrôler les correspondances entre fichiers | Pandas, jointures externes et internes, indicateur de jointure | [P6 – Notebook d'analyse](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P6 – Présentation, page 5](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=5) |
+| Réaliser des analyses univariées et détecter des valeurs atypiques | Boxplot, Z-score, écart interquartile (IQR) | [P6 – Notebook d'analyse](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P6 – Présentation, pages 7 à 10](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=7) |
+| Enrichir les données par la création de variables calculées (feature engineering) | Python, Pandas | [P6 – Présentation, page 6](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=6) |
 | Réaliser des analyses statistiques | Régression linéaire, corrélations, ACP | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Sélectionner les variables pertinentes et réduire la dimension des données | Analyse des corrélations, ACP | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 | Entraîner un modèle d'apprentissage supervisé pour réaliser une prédiction | Régression logistique, KNN, Random Forest | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
@@ -100,6 +104,7 @@ leur mise en pratique.
 | Définir le périmètre, les contraintes et les indicateurs de suivi | Cadrage fonctionnel, KPI | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Planifier et piloter un projet data | Trello, suivi des tâches, priorisation | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Formuler des recommandations adaptées aux enjeux métiers | Analyse des risques, analyse comparative, aide à la décision | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) · [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Analyser la performance commerciale et la concentration des ventes | Chiffre d'affaires, classement des références, analyse de Pareto | [P6 – Présentation, pages 11 et 12](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=11) |
 | Réaliser une étude de marché et identifier les opportunités de développement | Analyse PESTEL, segmentation des marchés, scoring multicritère | [P11 – Présentation des résultats](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pptx.pdf) |
 | Concevoir un blueprint répondant aux besoins utilisateurs | Analyse fonctionnelle, choix des indicateurs et des visualisations | [P10 – Blueprint](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_Blueprint_122026_ok.docx.pdf) |
 | Formaliser les besoins utilisateurs et les fonctionnalités d'un outil de pilotage | Product Strategy Canvas, User Stories | [P7 – Présentation, page 3](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_Presentation_Projet_Sanitoral_122026.pdf#page=3) |
@@ -157,6 +162,18 @@ les résultats, les recommandations ainsi que les livrables
 et les compétences associées.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck">
+<img src="https://raw.githubusercontent.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/main/Visuels/vignette.png" width="100%" alt="Analyse des corrélations entre stocks, ventes et prix chez BottleNeck">
+</a>
+<h3>P6 – Optimisation de la gestion des données d'une boutique</h3>
+<p>Rapprochement des données ERP et Web, analyse des ventes, de la rentabilité et des stocks pour orienter les décisions du comité de direction.</p>
+<p><strong>Outils :</strong> Python, Pandas, Jupyter, Matplotlib, Seaborn, Plotly</p>
+<a href="https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral">
