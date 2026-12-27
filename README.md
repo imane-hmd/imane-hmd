@@ -78,6 +78,7 @@ leur mise en pratique.
 | Automatiser les contrôles de qualité des données | dbt, tests unique, not_null, accepted_values | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) · [P8 – Présentation, page 8](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_3_presentation_112026.pdf#page=8) |
 | Documenter le lignage et assurer la traçabilité des transformations | DAG dbt, Git, GitHub | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
 | Appliquer les principes de minimisation, pseudonymisation et agrégation des données | SQL, dbt, gouvernance des données | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
+| Configurer la sécurité des données par profil utilisateur | Power BI, Row-Level Security (RLS) | [P7 – Tableau de bord Power BI](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_1_tableau_de_bord_122026.pbix) · [P7 – Présentation, page 5](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_Presentation_Projet_Sanitoral_122026.pdf#page=5) |
 
 ### Visualisation des données et aide à la décision
 
@@ -89,6 +90,7 @@ leur mise en pratique.
 | Construire un score multicritère d'aide à la décision | Scoring, normalisation Min-Max | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 | Concevoir des tableaux de bord interactifs | Power BI, filtres dynamiques, navigation, KPI | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
 | Intégrer les principes d'accessibilité dans les visualisations | Contrastes, textes alternatifs, ordre de tabulation | [P10 – Présentation, page 8](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_1_presentation_122026.pdf#page=8) |
+| Visualiser l'avancement des projets et les jalons dans le temps | Power BI, diagramme de Gantt | [P7 – Tableau de bord Power BI](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_1_tableau_de_bord_122026.pbix) |
 
 ### Analyse métier et gestion de projet
 
@@ -100,6 +102,7 @@ leur mise en pratique.
 | Formuler des recommandations adaptées aux enjeux métiers | Analyse des risques, analyse comparative, aide à la décision | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) · [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Réaliser une étude de marché et identifier les opportunités de développement | Analyse PESTEL, segmentation des marchés, scoring multicritère | [P11 – Présentation des résultats](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pptx.pdf) |
 | Concevoir un blueprint répondant aux besoins utilisateurs | Analyse fonctionnelle, choix des indicateurs et des visualisations | [P10 – Blueprint](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_Blueprint_122026_ok.docx.pdf) |
+| Formaliser les besoins utilisateurs et les fonctionnalités d'un outil de pilotage | Product Strategy Canvas, User Stories | [P7 – Présentation, page 3](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_Presentation_Projet_Sanitoral_122026.pdf#page=3) |
 
 ### Intelligence artificielle et amélioration continue
 
@@ -156,6 +159,15 @@ et les compétences associées.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral">
+<img src="https://raw.githubusercontent.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/main/Visuels/vignette.png" width="100%" alt="Page d'accueil du tableau de bord Power BI Sanitoral et indicateurs de suivi des projets">
+</a>
+<h3>P7 – Création d'un tableau de bord dynamique Sanitoral</h3>
+<p>Conception d'un outil de pilotage des projets IT et Marketing : coûts, délais, livrables et alertes de performance.</p>
+<p><strong>Outils :</strong> Power BI, Power Query, DAX, RLS</p>
+<a href="https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md">
 <img src="https://raw.githubusercontent.com/imane-hmd/p8-dbt-students/main/Visuels/vignette.png" width="100%" alt="Graphe de lignage des transformations sociodémographiques dans dbt">
 </a>
@@ -164,7 +176,6 @@ et les compétences associées.
 <p><strong>Outils :</strong> SQL, Snowflake, dbt, Python, GitHub</p>
 <a href="https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md">Découvrir le projet</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
   <tr>
 <td width="50%" valign="top">
