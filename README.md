@@ -76,6 +76,11 @@ leur mise en pratique.
 | Entraîner et exploiter un modèle d'apprentissage non supervisé | K-Means, CAH, méthode de Ward | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) · [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Évaluer et comparer les performances des modèles | Accuracy, F1-score, matrices de confusion | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
 | Préparer et transformer les données avec un outil ETL | Power Query | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
+| Créer et modéliser une base de données relationnelle selon la troisième forme normale (3NF) | MySQL Workbench, SQL, clés primaires et étrangères | [P5 – Schéma relationnel, page 7](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=7) |
+| Concevoir un dictionnaire de données et formaliser les règles de gestion | Excel, types de données, règles d'intégrité | [P5 – Dictionnaire de données](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_1_dictionnaire_de_donnees_112026.xlsx) |
+| Créer et déployer une base de données SQL dans le cloud | Databricks, SQL | [P5 – Création et chargement des tables, pages 8 à 10](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=8) |
+| Réaliser des requêtes SQL avancées pour répondre aux besoins métiers | SQL, agrégations, filtres complexes, jointures multiples, CTE | [P5 – Requêtes et résultats, pages 12 à 23](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=12) |
+| Intégrer les principes du RGPD dans la conception et la gouvernance d'une base de données | Minimisation, stratégie de sauvegarde, recommandations de conservation et de gestion des accès | [P5 – Présentation, page 4](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=4) |
 | Modéliser les données selon un schéma en étoile | Power BI, relations entre tables | [P10 – Schéma relationnel](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Schema_relationnel.png) |
 | Construire des mesures et des calculs dynamiques | DAX, Power BI | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
 | Concevoir et structurer un pipeline ELT | SQL, dbt Cloud, Snowflake, staging / intermediate / marts | [P8 – Documentation du workflow dbt](https://github.com/imane-hmd/p8-dbt-students/blob/main/Livrables/Hamidouche_Imane_2_Workflow_Documentation_DBT_112026.pdf) |
@@ -164,6 +169,15 @@ et les compétences associées.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL">
+<img src="https://raw.githubusercontent.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/main/Visuels/vignette.png" width="100%" alt="Schéma relationnel normalisé à six tables de la base immobilière DATAImmo">
+</a>
+<h3>P5 – Création et utilisation d'une base de données immobilière avec SQL</h3>
+<p>Création et modélisation d'une base immobilière normalisée (3NF), déploiement cloud et interrogation SQL pour analyser le marché immobilier.</p>
+<p><strong>Outils :</strong> SQL, Databricks, MySQL Workbench, Python, Pandas</p>
+<a href="https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck">
 <img src="https://raw.githubusercontent.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/main/Visuels/vignette.png" width="100%" alt="Analyse des corrélations entre stocks, ventes et prix chez BottleNeck">
 </a>
@@ -172,7 +186,6 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Pandas, Jupyter, Matplotlib, Seaborn, Plotly</p>
 <a href="https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck">Découvrir le projet</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
