@@ -116,6 +116,29 @@ la démarche analytique, les outils et méthodes mobilisés,
 les résultats, les recommandations ainsi que les livrables
 et les compétences associées.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P12-Detection-Faux-Billets">
+<img src="https://raw.githubusercontent.com/imane-hmd/P12-Detection-Faux-Billets/main/Visuels/vignette.png" width="100%" alt="Comparaison des performances des modèles">
+</a>
+<h3>P12 – Détection de faux billets</h3>
+<p>Comparaison de quatre modèles de machine learning et développement d'une application de détection automatique.</p>
+<p><strong>Outils :</strong> Python, Jupyter, Scikit-learn</p>
+<a href="https://github.com/imane-hmd/P12-Detection-Faux-Billets">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio">
+<img src="https://raw.githubusercontent.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/main/Visuels/vignette.png" width="100%" alt="Application BottleNeck de pilotage des stocks">
+</a>
+<h3>P13 – Pilotage d'un projet data augmenté avec l'IA</h3>
+<p>Fiabilisation des données, optimisation de la gestion des stocks et développement d'une application interactive.</p>
+<p><strong>Outils :</strong> Python, Pandas, ChatGPT, Streamlit, Excel</p>
+<a href="https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio">Découvrir le projet</a>
+</td>
+</tr>
+</table>
+
 ---
 
 ## Veille métier et technologique
