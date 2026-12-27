@@ -64,33 +64,56 @@ leur mise en pratique.
 
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
-| | | |
+| Nettoyer et fiabiliser les données | Python, Pandas | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) · [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
+| Réaliser des analyses statistiques | Régression linéaire, corrélations, ACP | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Entraîner un modèle d'apprentissage supervisé pour réaliser une prédiction | Régression logistique, KNN, Random Forest | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Entraîner et exploiter un modèle d'apprentissage non supervisé | K-Means | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Évaluer et comparer les performances des modèles | Accuracy, F1-score, matrices de confusion | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
 
 ### Visualisation des données et aide à la décision
 
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
-| | | |
+| Réaliser des visualisations pour interpréter les données | Python, graphiques statistiques, ACP | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
+| Construire des indicateurs de pilotage métier | Python, Pandas, Excel | [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
+| Concevoir une interface interactive d'aide à la décision | Streamlit, Python | [P13 – Application BottleNeck](https://bottleneck-pilotage-stocks-imane.streamlit.app) |
 
 ### Analyse métier et gestion de projet
 
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
-| | | |
+| Analyser et formaliser les besoins métiers | Analyse des besoins, cahier des charges fonctionnel | [P13 – Documentation, section 1](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Définir le périmètre, les contraintes et les indicateurs de suivi | Cadrage fonctionnel, KPI | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Planifier et piloter un projet data | Trello, suivi des tâches, priorisation | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Formuler des recommandations adaptées aux enjeux métiers | Analyse des risques, analyse comparative, aide à la décision | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) · [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 
 ### Intelligence artificielle et amélioration continue
 
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
-| | | |
+| Mettre en place une veille métier et technologique | Google Alerts, recherche documentaire, critères d'évaluation | [P13 – Veille métier et technologique](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/tree/main/Mission-2/Veille-metier-et-technologique) |
+| Exploiter l'intelligence artificielle pour améliorer un projet data | ChatGPT, formulation de prompts, validation humaine | [P13 – Documentation des expérimentations](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Comparer et évaluer des solutions techniques | Pandas, Pandera, Streamlit, analyse comparative | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Tester et valider les améliorations apportées | Tests de cohérence, comparaison des résultats, reproductibilité | [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
 
 ### Communication et accompagnement des utilisateurs
 
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
-| | | |
+| Présenter et synthétiser les résultats d'une analyse | PowerPoint, restitution visuelle, synthèse | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
+| Documenter une démarche analytique et les choix techniques | Documentation structurée, traçabilité des expérimentations | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Concevoir un support de formation adapté aux utilisateurs non techniques | Mini-plan de formation, guide pas à pas, accessibilité | [P13 – Support de formation](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
 
 ---
+
+### Compétences comportementales (Soft skills)
+
+| Compétences | Mise en pratique | Preuves associées |
+|---|---|---|
+| Organisation et gestion des priorités | Planification des tâches et respect des échéances | [P13 – Documentation du projet](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Rigueur et esprit critique | Contrôle de la qualité des données, évaluation des résultats et identification des limites | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
+| Autonomie et capacité d'apprentissage | Exploration et expérimentation de nouveaux outils | [P13 – Veille métier et technologique](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/tree/main/Mission-2/Veille-metier-et-technologique) |
+| Adaptabilité et résolution de problèmes | Recherche, comparaison et mise en œuvre de solutions adaptées aux besoins métiers | [P13 – Documentation des expérimentations](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 
 ## Formations et certifications
 
