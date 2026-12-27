@@ -70,6 +70,8 @@ leur mise en pratique.
 | Effectuer des jointures et contrôler les correspondances entre fichiers | Pandas, jointures externes et internes, indicateur de jointure | [P6 – Notebook d'analyse](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P6 – Présentation, page 5](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=5) |
 | Réaliser des analyses univariées et détecter des valeurs atypiques | Boxplot, Z-score, écart interquartile (IQR) | [P6 – Notebook d'analyse](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P6 – Présentation, pages 7 à 10](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=7) |
 | Enrichir les données par la création de variables calculées (feature engineering) | Python, Pandas | [P6 – Présentation, page 6](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=6) |
+| Harmoniser les unités de mesure et calculer des indicateurs rapportés à la population | Python, Pandas, conversions, proportions et agrégations | [P4 – Notebook d'analyse](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P4 – Présentation, page 4](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_3_presentation_082026.pdf#page=4) |
+| Analyser des évolutions temporelles et comparer des territoires | Python, Pandas, Matplotlib, Seaborn | [P4 – Présentation, pages 9 à 13](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_3_presentation_082026.pdf#page=9) |
 | Réaliser des analyses statistiques | Régression linéaire, corrélations, ACP | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Sélectionner les variables pertinentes et réduire la dimension des données | Analyse des corrélations, ACP | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 | Entraîner un modèle d'apprentissage supervisé pour réaliser une prédiction | Régression logistique, KNN, Random Forest | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
@@ -128,6 +130,7 @@ leur mise en pratique.
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
 | Présenter et synthétiser les résultats d'une analyse | PowerPoint, restitution visuelle, synthèse | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
+| Structurer une restitution de résultats par le Data Storytelling | Sélection de visualisations, hiérarchisation des constats, messages clés, PowerPoint / Google Slides | [P4 – Présentation de l'étude de santé publique](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_3_presentation_082026.pdf) · [P6 – Présentation des résultats](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf) |
 | Documenter une démarche analytique et les choix techniques | Documentation structurée, traçabilité des expérimentations | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Concevoir un support de formation adapté aux utilisateurs non techniques | Mini-plan de formation, guide pas à pas, accessibilité | [P13 – Support de formation](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
 
@@ -167,6 +170,18 @@ les résultats, les recommandations ainsi que les livrables
 et les compétences associées.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO">
+<img src="https://raw.githubusercontent.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/main/Visuels/vignette.png" width="100%" alt="Nuage de points illustrant le lien entre disponibilité calorique et sous-nutrition en 2017">
+</a>
+<h3>P4 – Réalisation d'une étude de santé publique</h3>
+<p>Analyse historique de la sous-nutrition, de la disponibilité et de l'aide alimentaires à partir des données de la FAO.</p>
+<p><strong>Outils :</strong> Python, Pandas, Jupyter, NumPy, Matplotlib, Seaborn</p>
+<a href="https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL">
