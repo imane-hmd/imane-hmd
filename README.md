@@ -65,9 +65,11 @@ leur mise en pratique.
 | Compétences | Outils et méthodes | Preuves associées |
 |---|---|---|
 | Nettoyer et fiabiliser les données | Python, Pandas | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) · [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
+| Collecter et consolider des données multisources | Python, Pandas, FAO, Banque mondiale | [P11 – Notebook de préparation](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_1_preparation_nettoyage_analyse_exploratoire_092026.ipynb) |
 | Réaliser des analyses statistiques | Régression linéaire, corrélations, ACP | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Sélectionner les variables pertinentes et réduire la dimension des données | Analyse des corrélations, ACP | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 | Entraîner un modèle d'apprentissage supervisé pour réaliser une prédiction | Régression logistique, KNN, Random Forest | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
-| Entraîner et exploiter un modèle d'apprentissage non supervisé | K-Means | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Entraîner et exploiter un modèle d'apprentissage non supervisé | K-Means, CAH, méthode de Ward | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) · [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Évaluer et comparer les performances des modèles | Accuracy, F1-score, matrices de confusion | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
 
 ### Visualisation des données et aide à la décision
@@ -77,6 +79,7 @@ leur mise en pratique.
 | Réaliser des visualisations pour interpréter les données | Python, graphiques statistiques, ACP | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
 | Construire des indicateurs de pilotage métier | Python, Pandas, Excel | [P13 – Notebook amélioré](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
 | Concevoir une interface interactive d'aide à la décision | Streamlit, Python | [P13 – Application BottleNeck](https://bottleneck-pilotage-stocks-imane.streamlit.app) |
+| Construire un score multicritère d'aide à la décision | Scoring, normalisation Min-Max | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 
 ### Analyse métier et gestion de projet
 
@@ -86,6 +89,7 @@ leur mise en pratique.
 | Définir le périmètre, les contraintes et les indicateurs de suivi | Cadrage fonctionnel, KPI | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Planifier et piloter un projet data | Trello, suivi des tâches, priorisation | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Formuler des recommandations adaptées aux enjeux métiers | Analyse des risques, analyse comparative, aide à la décision | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) · [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Réaliser une étude de marché et identifier les opportunités de développement | Analyse PESTEL, segmentation des marchés, scoring multicritère | [P11 – Présentation des résultats](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pptx.pdf) |
 
 ### Intelligence artificielle et amélioration continue
 
