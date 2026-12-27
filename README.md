@@ -80,6 +80,7 @@ leur mise en pratique.
 | Préparer et transformer les données avec un outil ETL | Power Query | [P10 – Tableau de bord Power BI](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_tableau_de_bord_DWFA_122026.pbix) |
 | Créer et modéliser une base de données relationnelle selon la troisième forme normale (3NF) | MySQL Workbench, SQL, clés primaires et étrangères | [P5 – Schéma relationnel, page 7](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=7) |
 | Concevoir un dictionnaire de données et formaliser les règles de gestion | Excel, types de données, règles d'intégrité | [P5 – Dictionnaire de données](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_1_dictionnaire_de_donnees_112026.xlsx) |
+| Créer et alimenter des tables SQL en contrôlant l'intégrité référentielle | MySQL, InnoDB, DDL, LOAD DATA INFILE, contraintes PK/FK | [P3 – Document technique, page 4](https://github.com/imane-hmd/P3-Requetes-SQL-Base-de-Donnees/blob/main/Livrables/Hamidouche_Imane_1_document_technique_102026.pdf#page=4) · [P3 – Contrôles de chargement, page 7](https://github.com/imane-hmd/P3-Requetes-SQL-Base-de-Donnees/blob/main/Livrables/Hamidouche_Imane_3_methodologie_102026.pdf#page=7) |
 | Créer et déployer une base de données SQL dans le cloud | Databricks, SQL | [P5 – Création et chargement des tables, pages 8 à 10](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=8) |
 | Réaliser des requêtes SQL avancées pour répondre aux besoins métiers | SQL, agrégations, filtres complexes, jointures multiples, CTE | [P5 – Requêtes et résultats, pages 12 à 23](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=12) |
 | Intégrer les principes du RGPD dans la conception et la gouvernance d'une base de données | Minimisation, stratégie de sauvegarde, recommandations de conservation et de gestion des accès | [P5 – Présentation, page 4](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL/blob/main/Livrables/Hamidouche_Imane_2_support_presentation_112026.pptx.pdf#page=4) |
@@ -172,6 +173,15 @@ et les compétences associées.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P3-Requetes-SQL-Base-de-Donnees">
+<img src="https://raw.githubusercontent.com/imane-hmd/P3-Requetes-SQL-Base-de-Donnees/main/Visuels/vignette.png" width="100%" alt="Schéma relationnel EER des tables Contrat et Region dans MySQL Workbench">
+</a>
+<h3>P3 – Requêtes d'une base de données avec SQL</h3>
+<p>Création et chargement d'une base relationnelle d'assurance habitation, contrôle d'intégrité et rédaction de douze requêtes métiers.</p>
+<p><strong>Outils :</strong> SQL, MySQL, MySQL Workbench</p>
+<a href="https://github.com/imane-hmd/P3-Requetes-SQL-Base-de-Donnees">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO">
 <img src="https://raw.githubusercontent.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/main/Visuels/vignette.png" width="100%" alt="Nuage de points illustrant le lien entre disponibilité calorique et sous-nutrition en 2017">
 </a>
@@ -180,7 +190,6 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Pandas, Jupyter, NumPy, Matplotlib, Seaborn</p>
 <a href="https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO">Découvrir le projet</a>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
