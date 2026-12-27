@@ -72,7 +72,9 @@ leur mise en pratique.
 | Enrichir les données par la création de variables calculées (feature engineering) | Python, Pandas | [P6 – Présentation, page 6](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=6) |
 | Harmoniser les unités de mesure et calculer des indicateurs rapportés à la population | Python, Pandas, conversions, proportions et agrégations | [P4 – Notebook d'analyse](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_1_notebook_082026.ipynb) · [P4 – Présentation, page 4](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_3_presentation_082026.pdf#page=4) |
 | Analyser des évolutions temporelles et comparer des territoires | Python, Pandas, Matplotlib, Seaborn | [P4 – Présentation, pages 9 à 13](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO/blob/main/Livrables/Hamidouche_Imane_3_presentation_082026.pdf#page=9) |
+| Lisser une série temporelle et identifier des variations atypiques | Moyenne mobile, agrégations temporelles, Python | [P9 – Notebook d'analyse des ventes](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_01_notebook_092026.ipynb) · [P9 – Présentation, pages 4 et 5](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_2_support_092026.pdf#page=4) |
 | Réaliser des analyses statistiques | Régression linéaire, corrélations, ACP | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
+| Formuler des hypothèses et réaliser des tests statistiques | Khi-deux, V de Cramér, Pearson, Spearman, Shapiro-Wilk, Levene, Kruskal-Wallis, êta-carré | [P9 – Notebook de tests statistiques](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_02_notebook_092026.ipynb) |
 | Sélectionner les variables pertinentes et réduire la dimension des données | Analyse des corrélations, ACP | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) |
 | Entraîner un modèle d'apprentissage supervisé pour réaliser une prédiction | Régression logistique, KNN, Random Forest | [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Entraîner et exploiter un modèle d'apprentissage non supervisé | K-Means, CAH, méthode de Ward | [P11 – Notebook de clustering](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_2_clustering_visualisations_092026%2021.23.13.ipynb) · [P12 – Notebook d'analyse](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
@@ -113,6 +115,8 @@ leur mise en pratique.
 | Planifier et piloter un projet data | Trello, suivi des tâches, priorisation | [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Formuler des recommandations adaptées aux enjeux métiers | Analyse des risques, analyse comparative, aide à la décision | [P12 – Présentation des résultats](https://github.com/imane-hmd/P12-Detection-Faux-Billets/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pdf) · [P13 – Documentation de la démarche](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/blob/main/Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Analyser la performance commerciale et la concentration des ventes | Chiffre d'affaires, classement des références, analyse de Pareto | [P6 – Présentation, pages 11 et 12](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck/blob/main/Livrables/Imane_Hamidouche_2_presentation_092026.pdf#page=11) |
+| Mesurer la concentration du chiffre d'affaires au sein d'un portefeuille clients | Courbe de Lorenz, indice de Gini | [P9 – Notebook d'analyse des ventes](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_01_notebook_092026.ipynb) · [P9 – Courbe de Lorenz, page 11](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_2_support_092026.pdf#page=11) |
+| Analyser et segmenter les comportements d'achat des clients | Analyse B2B/B2C, indicateurs clients, analyses bivariées | [P9 – Notebook d'analyse des comportements](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_02_notebook_092026.ipynb) · [P9 – Synthèse des profils clients, page 18](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie/blob/main/Livrables/Hamidouche_Imane_2_support_092026.pdf#page=18) |
 | Réaliser une étude de marché et identifier les opportunités de développement | Analyse PESTEL, segmentation des marchés, scoring multicritère | [P11 – Présentation des résultats](https://github.com/imane-hmd/P11-Etude-de-Marche/blob/main/Livrables/Hamidouche_Imane_3_presentation_102026.pptx.pdf) |
 | Concevoir un blueprint répondant aux besoins utilisateurs | Analyse fonctionnelle, choix des indicateurs et des visualisations | [P10 – Blueprint](https://github.com/imane-hmd/P10-Etude-Eau-Potable/blob/main/Livrables/Hamidouche_Imane_2_Blueprint_122026_ok.docx.pdf) |
 | Formaliser les besoins utilisateurs et les fonctionnalités d'un outil de pilotage | Product Strategy Canvas, User Stories | [P7 – Présentation, page 3](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral/blob/main/Livrables/Hamidouche_Imane_Presentation_Projet_Sanitoral_122026.pdf#page=3) |
@@ -231,7 +235,16 @@ et les compétences associées.
 <a href="https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md">Découvrir le projet</a>
 </td>
 </tr>
-  <tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie">
+<img src="https://raw.githubusercontent.com/imane-hmd/P9-Analyse-Ventes-Librairie/main/Visuels/vignette.png" width="100%" alt="Évolution mensuelle du chiffre d'affaires de Lapage et moyenne mobile à trois mois">
+</a>
+<h3>P9 – Analyse des ventes d'une librairie</h3>
+<p>Analyse des performances commerciales, séries temporelles, comportements d'achat et tests statistiques pour orienter la stratégie de Lapage.</p>
+<p><strong>Outils :</strong> Python, Pandas, Jupyter, Matplotlib, Seaborn, SciPy</p>
+<a href="https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie">Découvrir le projet</a>
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P10-Etude-Eau-Potable">
 <img src="https://raw.githubusercontent.com/imane-hmd/P10-Etude-Eau-Potable/main/Visuels/vignette.png" width="100%" alt="Tableau de bord Power BI sur l'accès à l'eau potable">
@@ -241,6 +254,8 @@ et les compétences associées.
 <p><strong>Outils :</strong> Power BI, Power Query, DAX</p>
 <a href="https://github.com/imane-hmd/P10-Etude-Eau-Potable">Découvrir le projet</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P11-Etude-de-Marche">
 <img src="https://raw.githubusercontent.com/imane-hmd/P11-Etude-de-Marche/main/Visuels/vignette.png" width="100%" alt="Segmentation des marchés par classification ascendante hiérarchique">
@@ -250,8 +265,6 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Jupyter, ACP, CAH, K-Means</p>
 <a href="https://github.com/imane-hmd/P11-Etude-de-Marche">Découvrir le projet</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P12-Detection-Faux-Billets">
 <img src="https://raw.githubusercontent.com/imane-hmd/P12-Detection-Faux-Billets/main/Visuels/vignette.png" width="100%" alt="Comparaison des performances des modèles">
@@ -261,6 +274,8 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Jupyter, Scikit-learn</p>
 <a href="https://github.com/imane-hmd/P12-Detection-Faux-Billets">Découvrir le projet</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio">
 <img src="https://raw.githubusercontent.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio/main/Visuels/vignette.png" width="100%" alt="Application BottleNeck de pilotage des stocks">
@@ -270,6 +285,7 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Pandas, ChatGPT, Streamlit, Excel</p>
 <a href="https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio">Découvrir le projet</a>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
