@@ -146,6 +146,15 @@ et les compétences associées.
 <table>
   <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P10-Etude-Eau-Potable">
+<img src="https://raw.githubusercontent.com/imane-hmd/P10-Etude-Eau-Potable/main/Visuels/vignette.png" width="100%" alt="Tableau de bord Power BI sur l'accès à l'eau potable">
+</a>
+<h3>P10 – Étude sur l'accès à l'eau potable</h3>
+<p>Conception d'un tableau de bord interactif à trois échelles géographiques pour identifier les zones prioritaires d'intervention d'une ONG.</p>
+<p><strong>Outils :</strong> Power BI, Power Query, DAX</p>
+<a href="https://github.com/imane-hmd/P10-Etude-Eau-Potable">Découvrir le projet</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P11-Etude-de-Marche">
 <img src="https://raw.githubusercontent.com/imane-hmd/P11-Etude-de-Marche/main/Visuels/vignette.png" width="100%" alt="Segmentation des marchés par classification ascendante hiérarchique">
 </a>
@@ -154,7 +163,6 @@ et les compétences associées.
 <p><strong>Outils :</strong> Python, Jupyter, ACP, CAH, K-Means</p>
 <a href="https://github.com/imane-hmd/P11-Etude-de-Marche">Découvrir le projet</a>
 </td>
-<td width="50%"></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
