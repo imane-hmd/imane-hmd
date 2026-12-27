@@ -140,6 +140,18 @@ les résultats, les recommandations ainsi que les livrables
 et les compétences associées.
 
 <table>
+  <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/imane-hmd/P11-Etude-de-Marche">
+<img src="https://raw.githubusercontent.com/imane-hmd/P11-Etude-de-Marche/main/Visuels/vignette.png" width="100%" alt="Segmentation des marchés par classification ascendante hiérarchique">
+</a>
+<h3>P11 – Étude de marché à l'international</h3>
+<p>Segmentation de 142 pays et identification des marchés prioritaires pour une stratégie d'exportation.</p>
+<p><strong>Outils :</strong> Python, Jupyter, ACP, CAH, K-Means</p>
+<a href="https://github.com/imane-hmd/P11-Etude-de-Marche">Découvrir le projet</a>
+</td>
+<td width="50%"></td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/imane-hmd/P12-Detection-Faux-Billets">
