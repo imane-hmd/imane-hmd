@@ -325,6 +325,7 @@ l'émission Culture IA.
 Pour en savoir plus sur mon parcours professionnel
 ou échanger autour d'opportunités et de projets :
 
+- 🌐 **[Consulter mon site web – Portfolio professionnel](https://imane-hamidouche-portfolio.affectionateessay33.chatgpt.site)**
 - 📄 **[Consulter mon CV](./CV_Imane_Hamidouche.pdf)**
 - 💼 **[Consulter mon profil LinkedIn](https://www.linkedin.com/in/imane-hamidouche-chef-projet-web/)**
 - ✉️ **[Me contacter par e-mail](mailto:imanepro@icloud.com)**
